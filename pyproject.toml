@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-ty360-photo-edit"
+description = "ComfyUI nodes for previewing, round-tripping, and pasteback editing 360 ERP photos."
+version = "0.1.0"
+license = {file = "LICENSE"}
+
+[tool.comfy]
+PublisherId = "ty360"
+DisplayName = "TY360 Photo Edit"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
